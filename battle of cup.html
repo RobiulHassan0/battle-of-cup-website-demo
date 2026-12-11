@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Battle of Cups | বিক্রয়ের লড়াই, অর্জনের গল্প</title>
+<meta name="description" content="Battle of Cups — শিক্ষার্থীদের বিক্রয় প্রতিযোগিতার অফিসিয়াল পারফরম্যান্স ওয়েবসাইট।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ink:#191638;--ink2:#292451;--muted:#797692;--paper:#f7f6fc;--white:#fff;
+ --purple:#684cff;--purple2:#846cff;--coral:#ff625f;--mint:#1fc9a5;--gold:#ffb51b;
+ --line:#ece9f5;--soft:#f0edff;--shadow:0 14px 38px rgba(34,25,79,.08);--radius:22px
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Hind Siliguri',sans-serif}
+button,input,select{font:inherit}button{cursor:pointer}.wrap{max-width:1240px;margin:auto;padding-left:28px;padding-right:28px}
+.site-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.header-inner{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);cursor:pointer}
+.brand-mark{width:43px;height:43px;border-radius:15px;background:linear-gradient(145deg,#836cff,#5639e8);display:grid;place-items:center;color:#fff;font-size:23px;font-weight:700;box-shadow:0 8px 18px #684cff38}
+.brand-name{font:800 14px Manrope;letter-spacing:1.2px}.brand-sub{display:block;color:#9691ad;font-size:10px;letter-spacing:.4px;margin-top:3px}
+.header-right{display:flex;align-items:center;gap:11px}.batch-pill{background:#f4f1ff;border:1px solid #e7e1ff;color:#6045e6;padding:8px 13px;border-radius:30px;font-size:11px;font-weight:600}
+.header-cta{background:var(--ink);color:#fff;border:0;border-radius:11px;padding:10px 15px;font-size:12px;font-weight:600}
+.menu-toggle{display:none;background:#f3f0ff;border:0;width:40px;height:40px;border-radius:12px;color:var(--ink);font-size:20px}
+.main-nav{background:#fff;border-top:1px solid #f4f2f9}
+.nav-inner{display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:none}.nav-inner::-webkit-scrollbar{display:none}
+.nav-tab{border:0;background:transparent;color:#77728f;padding:14px 17px 13px;font-size:13px;white-space:nowrap;border-bottom:3px solid transparent;transition:.2s}
+.nav-tab:hover{color:var(--purple);background:#faf9ff}.nav-tab.active{color:var(--purple);font-weight:700;border-bottom-color:var(--purple)}
+.hero{padding-top:34px}
+.hero-shell{border-radius:30px;min-height:330px;position:relative;overflow:hidden;background:linear-gradient(112deg,#1b1745 0%,#30256d 53%,#6046e8 100%);color:#fff;padding:45px 48px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;box-shadow:0 22px 48px #2b205d25}
+.hero-shell:before{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff1c;border-radius:50%;right:3%;top:-190px;box-shadow:0 0 0 45px #ffffff08,0 0 0 95px #ffffff06}
+.hero-shell:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff20;border-radius:50%;right:23%;bottom:-200px}
+.hero-copy{position:relative;z-index:2;max-width:590px}.eyebrow{font:700 10px Manrope;letter-spacing:2px;text-transform:uppercase;color:#a99aff}
+.hero h1{font-size:42px;line-height:1.2;margin:12px 0 13px;max-width:550px}.hero h1 em{font-style:normal;color:#ffd06a}
+.hero-copy p{color:#d0cbed;font-size:14px;line-height:1.9;max-width:490px;margin:0}
+.hero-actions{display:flex;gap:10px;margin-top:23px;flex-wrap:wrap}
+.btn-primary,.btn-outline{border:0;border-radius:12px;padding:12px 18px;font-size:12px;font-weight:700;transition:.2s}
+.btn-primary{background:#ffbd3e;color:#352400;box-shadow:0 8px 20px #ffbd3e30}.btn-primary:hover{transform:translateY(-2px);background:#ffd071}
+.btn-outline{background:#ffffff14;border:1px solid #ffffff45;color:#fff}.btn-outline:hover{background:#ffffff25}
+.hero-art{position:relative;z-index:1;min-height:230px;display:flex;align-items:center;justify-content:center}
+.hero-orbit{width:245px;height:245px;border-radius:50%;border:1px solid #ffffff2c;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#ffffff16,transparent 68%)}
+.hero-cup{width:142px;height:158px;border-radius:18px 18px 48px 48px;background:linear-gradient(145deg,#fff8e7,#ffbe4a 65%,#e88b20);position:relative;transform:rotate(-8deg);box-shadow:0 25px 35px #100d303f,inset -13px -10px 20px #b96a2840}
+.hero-cup:before{content:"";position:absolute;width:52px;height:65px;border:12px solid #ffc65d;border-left:0;border-radius:0 35px 35px 0;right:-43px;top:30px}
+.hero-cup:after{content:"";position:absolute;left:0;right:0;top:-7px;height:18px;background:#fff3d8;border-radius:50%;box-shadow:inset 0 -4px 5px #d58d2e55}
+.cup-steam{position:absolute;top:15px;left:50%;width:70px;height:65px;border-left:3px solid #fff8;border-radius:50%;transform:rotate(20deg);filter:blur(1px)}
+.float-tag{position:absolute;background:#fff;color:var(--ink);border-radius:13px;padding:10px 13px;box-shadow:0 12px 25px #100c3033;font-size:11px;font-weight:700}
+.float-tag small{display:block;color:#8b86a4;font-size:9px;font-weight:500}.tag-one{top:20px;left:0}.tag-two{right:-4px;bottom:23px}.tag-star{position:absolute;right:18px;top:28px;color:#ffd16b;font-size:30px}
+.section{padding-top:34px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:17px}
+.section-kicker{font:700 10px Manrope;letter-spacing:1.7px;color:var(--purple);text-transform:uppercase}
+.section-head h2{font-size:24px;margin:5px 0 3px;line-height:1.3}.section-head p{font-size:12px;color:var(--muted);margin:0}
+.text-link{border:0;background:transparent;color:var(--purple);font-size:12px;font-weight:700;padding:8px 0}.text-link:hover{text-decoration:underline}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat{border-radius:18px;padding:19px 21px;min-height:112px;color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.stat:after{content:"";position:absolute;width:105px;height:105px;border-radius:30px;background:#ffffff18;right:-20px;top:18px;transform:rotate(20deg)}
+.stat.purple{background:linear-gradient(120deg,#755aff,#583ce7)}.stat.coral{background:linear-gradient(120deg,#ff756d,#f45159)}.stat.mint{background:linear-gradient(120deg,#27d5ae,#10b894);color:#073c35}
+.stat-label{font-size:12px;opacity:.88}.stat-value{font:800 28px Manrope;margin-top:7px;letter-spacing:-1px}.stat-note{font-size:10px;opacity:.76;margin-top:3px}
+.mini-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:12px}
+.mini-stat{background:#fff;border:1px solid #efecf7;border-radius:15px;padding:13px 15px;box-shadow:0 6px 18px #21164e06}
+.mini-stat span{font-size:10px;color:var(--muted);display:block}.mini-stat b{font:800 17px Manrope;display:block;margin-top:4px}
+.highlight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.highlight{background:#211c4d;color:#fff;border-radius:16px;padding:14px 16px;display:flex;align-items:center;gap:12px}
+.highlight-icon{width:38px;height:38px;border-radius:12px;background:#ffbd3e;color:#372600;display:grid;place-items:center;font-size:18px;flex:none}
+.highlight:nth-child(2) .highlight-icon{background:#ff7770;color:#4d1717}.highlight:nth-child(3) .highlight-icon{background:#20cba5;color:#063e34}
+.highlight small{display:block;color:#bdb8dc;font-size:10px}.highlight b{display:block;font-size:13px}.highlight strong{color:#ffd16b}
+.panel{background:#fff;border:1px solid #efecf7;border-radius:20px;padding:20px 22px;box-shadow:var(--shadow)}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.panel-head h3{font-size:16px;margin:0}.panel-head p{font-size:10px;color:var(--muted);margin:3px 0 0}
+.legend{display:flex;gap:13px;font-size:10px;color:var(--muted)}.legend i,.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.chart{height:220px;width:100%;display:block}
+.analytics-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:14px;margin-top:14px}
+.donut-row{display:flex;align-items:center;gap:18px;min-height:145px}
+.donut{width:116px;height:116px;border-radius:50%;position:relative;flex:none}
+.donut:after{content:"";position:absolute;inset:18px;background:#fff;border-radius:50%}
+.donut-center{position:absolute;z-index:1;inset:0;display:grid;place-content:center;text-align:center;font:800 16px Manrope}.donut-center small{font:400 9px 'Hind Siliguri';color:var(--muted)}
+.donut-legend{font-size:11px;line-height:2.2}.donut-legend b{font-family:Manrope;margin-left:3px}
+.filter-bar{background:#fff;border:1px solid #efecf7;border-radius:17px;padding:12px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;box-shadow:0 7px 20px #21164e06}
+.filter-label{font-size:11px;font-weight:700;color:#77718f;padding:0 6px}
+.filter-chip{border:1px solid #eae6f5;background:#fff;color:#77718f;border-radius:10px;padding:9px 13px;font-size:11px;white-space:nowrap}
+.filter-chip.active{background:#eeeaff;color:#5c42e8;border-color:#dcd4ff;font-weight:700}
+.search{flex:1;min-width:180px;border:1px solid #eae6f5;background:#fbfaff;border-radius:10px;padding:10px 13px;font-size:11px;outline:none}
+.select{border:1px solid #eae6f5;background:#fff;border-radius:10px;padding:9px 12px;font-size:11px;color:#625d7d;outline:none}
+.team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.team-card{background:#fff;border:1px solid #efecf7;border-radius:20px;overflow:hidden;box-shadow:0 9px 25px #21164e08;cursor:pointer;transition:.22s}
+.team-card:hover,.person-card:hover{transform:translateY(-4px);box-shadow:0 18px 35px #21164e17}
+.team-cover{height:158px;position:relative;overflow:hidden;padding:18px 20px;color:#fff;display:flex;align-items:end;background:linear-gradient(120deg,#211c50,#755bff)}
+.team-cover:before{content:"";position:absolute;width:240px;height:240px;border:1px solid #ffffff32;border-radius:50%;right:-25px;top:-125px;box-shadow:0 0 0 30px #ffffff0a,0 0 0 65px #ffffff08}
+.team-cover:after{content:"";position:absolute;width:135px;height:135px;border:1px solid #ffffff35;border-radius:50%;right:100px;bottom:-95px}
+.team-cover.tone2{background:linear-gradient(120deg,#0e4854,#21c9a4)}.team-cover.tone3{background:linear-gradient(120deg,#682f4a,#ff776c)}.team-cover.tone4{background:linear-gradient(120deg,#60421c,#f4b02e)}
+.team-cover h3{font-size:25px;margin:3px 0 0;position:relative;z-index:1}.team-cover small{font-size:10px;color:#ffffffc9;position:relative;z-index:1}
+.team-avatars{position:absolute;right:20px;bottom:19px;display:flex;z-index:2}.team-avatars span{width:38px;height:38px;border:2px solid #fff;border-radius:50%;background:#eee8ff;color:#4e3ba8;display:grid;place-items:center;font-size:11px;font-weight:700;margin-left:-9px}
+.team-body{padding:16px 18px}.team-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.team-metrics span{display:block;font-size:10px;color:var(--muted)}.team-metrics b{font:700 15px Manrope}
+.team-foot{border-top:1px solid var(--line);margin-top:13px;padding-top:11px;display:flex;justify-content:space-between;gap:8px;font-size:10px;color:var(--muted)}.team-foot strong{color:var(--purple)}
+.person-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.person-card{position:relative;background:#fff;border:1px solid #efecf7;border-radius:17px;padding:15px;box-shadow:0 7px 20px #21164e07;cursor:pointer;transition:.2s}
+.person-card.rank1{border-color:#f0cf70;background:linear-gradient(145deg,#fffdf5,#fff)}.person-card.rank2{border-color:#cbd0dc}.person-card.rank3{border-color:#e3b998}
+.rank-badge{position:absolute;right:12px;top:12px;background:#f1eff8;border-radius:8px;padding:4px 8px;font:800 10px Manrope;color:#6e698b}
+.rank1 .rank-badge{background:#fff0bf;color:#906000}.person-top{display:flex;align-items:center;gap:11px;margin-bottom:13px}
+.person-avatar{width:47px;height:47px;border-radius:15px;background:linear-gradient(135deg,#eee8ff,#cfc4ff);display:grid;place-items:center;color:#5b43c9;font-size:17px;font-weight:700;flex:none}
+.person-name{font-size:13px;font-weight:700;padding-right:43px}.person-meta{font-size:10px;color:var(--muted);margin-top:2px}
+.person-stats{display:grid;grid-template-columns:1fr 1fr;gap:9px;border-top:1px solid var(--line);padding-top:11px}
+.person-stats span{display:block;font-size:10px;color:var(--muted)}.person-stats b{font:700 14px Manrope}.green{color:#0eaa83}
+.leaderboard-list{background:#fff;border:1px solid #efecf7;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.leader-row{display:grid;grid-template-columns:48px 1.6fr 1fr .8fr .8fr;gap:10px;align-items:center;padding:13px 18px;border-bottom:1px solid #f0edf7;cursor:pointer;font-size:11px}
+.leader-row:last-child{border-bottom:0}.leader-row:hover{background:#fbfaff}.leader-row.head{background:#f8f6fd;color:#85809f;font-weight:600;cursor:default}
+.leader-person{display:flex;align-items:center;gap:9px;font-weight:700}.leader-person .person-avatar{width:34px;height:34px;border-radius:11px;font-size:12px}
+.rank-number{font:800 13px Manrope;color:#77718f}.rank-number.gold{color:#d39409}.rank-number.silver{color:#858b9b}.rank-number.bronze{color:#b9784b}
+.detail-hero{background:linear-gradient(115deg,#211b53,#5743b8);border-radius:22px;padding:23px;color:#fff;display:flex;align-items:center;gap:16px;margin-bottom:14px;position:relative;overflow:hidden}
+.detail-hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff20;border-radius:50%;right:-50px;top:-120px}
+.detail-avatar{width:72px;height:72px;border-radius:22px;background:#e8e1ff;color:#5740c5;display:grid;place-items:center;font-size:25px;font-weight:700;border:3px solid #ffffff70;flex:none}
+.detail-hero h2{font-size:22px;margin:0}.detail-hero p{font-size:11px;color:#d0c9ef;margin:4px 0 0}.detail-badge{margin-left:auto;z-index:1;background:#ffffff20;border:1px solid #ffffff35;border-radius:11px;padding:9px 12px;font-size:11px}
+.detail-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.detail-stat{background:#fff;border:1px solid #efecf7;border-radius:15px;padding:14px}.detail-stat span{display:block;color:var(--muted);font-size:10px}.detail-stat b{display:block;font:800 17px Manrope;margin-top:4px}
+.detail-columns{display:grid;grid-template-columns:1.25fr .75fr;gap:14px;margin-top:14px}
+.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:11px}th{text-align:left;background:#f8f6fd;color:#7e789b;font-weight:600;padding:11px 12px}td{padding:12px;border-bottom:1px solid #f0edf7}tbody tr:hover{background:#fbfaff}
+.member-row{display:flex;align-items:center;gap:9px;padding:10px 0;border-bottom:1px solid var(--line);font-size:11px;cursor:pointer}.member-row:last-child{border:0}.member-row .person-avatar{width:34px;height:34px;border-radius:11px;font-size:12px}.member-row small{display:block;color:var(--muted);font-size:9px}.member-row b{margin-left:auto;font:700 11px Manrope}
+.feedback{margin-top:14px;background:#fff9ec;border:1px solid #ffedc8;border-radius:17px;padding:17px}.stars{color:#f2ae16;letter-spacing:2px}.feedback p{font-size:12px;color:#635b49;line-height:1.8;margin:8px 0}
+.empty{background:#fff;border:1px dashed #dcd6ee;border-radius:16px;text-align:center;color:var(--muted);padding:35px}
+.about-band{background:#211c4d;color:#fff;border-radius:22px;padding:25px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:30px}
+.about-band h3{margin:0;font-size:19px}.about-band p{color:#c7c1e3;font-size:11px;line-height:1.8;margin:5px 0 0;max-width:650px}
+.site-footer{margin-top:32px;background:#fff;border-top:1px solid var(--line);padding:25px 0;color:#8984a1;font-size:10px}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;align-items:center}.footer-brand{font:800 12px Manrope;color:var(--ink);letter-spacing:1px}
+.hidden{display:none!important}
+@media(max-width:900px){.hero-shell{padding:35px 30px;grid-template-columns:1fr .7fr}.hero h1{font-size:35px}.person-grid{grid-template-columns:repeat(2,1fr)}.analytics-grid{grid-template-columns:1fr}.mini-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){
+ .wrap{padding-left:15px;padding-right:15px}.header-inner{height:67px}.brand-mark{width:38px;height:38px}.brand-name{font-size:12px}.brand-sub{font-size:9px}.batch-pill{display:none}.header-cta{padding:9px 11px;font-size:10px}.menu-toggle{display:block}
+ .main-nav{display:none}.main-nav.open{display:block}.nav-inner{padding:0 10px}.nav-tab{padding:13px 12px 11px;font-size:11px}
+ .hero{padding-top:17px}.hero-shell{display:block;padding:28px 22px 22px;min-height:0;border-radius:22px}.hero h1{font-size:29px}.hero-copy p{font-size:12px}.hero-art{min-height:180px;margin-top:12px}.hero-orbit{width:175px;height:175px}.hero-cup{transform:scale(.78) rotate(-8deg)}.tag-one{left:-4px;top:15px}.tag-two{right:-2px;bottom:10px}.float-tag{font-size:10px;padding:8px 10px}
+ .section{padding-top:25px}.section-head h2{font-size:21px}.section-head p{font-size:10px}.stat-grid{gap:8px}.stat{padding:13px;min-height:92px;border-radius:14px}.stat-value{font-size:21px}.stat-label{font-size:10px}.mini-grid{gap:8px}.mini-stat{padding:11px}.mini-stat b{font-size:15px}.highlight-grid{grid-template-columns:1fr;gap:8px}.highlight{padding:10px 12px}
+ .panel{padding:15px}.chart{height:190px}.team-grid{grid-template-columns:1fr}.person-grid{grid-template-columns:1fr 1fr;gap:9px}.person-card{padding:11px}.person-avatar{width:39px;height:39px;border-radius:12px}.person-name{font-size:11px}.person-stats b{font-size:12px}.person-meta{font-size:9px}
+ .filter-bar{padding:9px;gap:7px}.filter-label{display:none}.search{min-width:100%;order:-1}.filter-chip,.select{font-size:10px;padding:8px 10px}
+ .detail-columns{grid-template-columns:1fr}.detail-stats{grid-template-columns:repeat(2,1fr)}.detail-hero{padding:16px;gap:11px}.detail-avatar{width:56px;height:56px;border-radius:17px}.detail-hero h2{font-size:17px}.detail-badge{display:none}
+ .leader-row{grid-template-columns:28px 1.5fr .8fr .8fr;padding:11px 10px;font-size:10px}.leader-row>*:nth-child(3){display:none}.leader-row.head>*:nth-child(3){display:none}
+ .about-band{display:block;padding:20px}.about-band .btn-primary{margin-top:14px}.footer-inner{display:block;text-align:center}.footer-brand{margin-bottom:7px}
+}
+@media(max-width:380px){.person-grid{grid-template-columns:1fr}.hero h1{font-size:26px}.stat-grid{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}}
+</style>
+</head>
+<body>
+<header class="site-header">
+ <div class="wrap header-inner">
+  <div class="brand" onclick="go('home')"><div class="brand-mark">杯</div><div><span class="brand-name">BATTLE OF CUPS</span><span class="brand-sub">অফিশিয়াল প্রতিযোগিতা ওয়েবসাইট</span></div></div>
+  <div class="header-right"><span class="batch-pill">● ব্যাচ ২০২৬</span><button class="header-cta" onclick="go('leaderboard')">লিডারবোর্ড দেখুন ↗</button><button class="menu-toggle" id="menuToggle" aria-label="মেনু">☰</button></div>
+ </div>
+ <nav class="main-nav" id="mainNav"><div class="wrap nav-inner">
+  <button class="nav-tab active" data-page="home">⌂ &nbsp;ওভারভিউ</button>
+  <button class="nav-tab" data-page="teams">◈ &nbsp;সকল টিম</button>
+  <button class="nav-tab" data-page="participants">♙ &nbsp;অংশগ্রহণকারী</button>
+  <button class="nav-tab" data-page="leaderboard">♛ &nbsp;লিডারবোর্ড</button>
+ </div></nav>
+</header>
+<main class="wrap" id="content"></main>
+<footer class="site-footer"><div class="wrap footer-inner"><div><div class="footer-brand">BATTLE OF CUPS</div><div>বিক্রয়ের লড়াই, অর্জনের গল্প।</div></div><div>একটি শিক্ষামূলক বিক্রয় প্রতিযোগিতা · ডেমো ওয়েবসাইট</div></div></footer>
+<script>
+const teams=[
+{id:'vanguard',name:'ভ্যানগার্ড',leader:'আরিফুর রহমান আকিব',members:[1304,1319,1318,1308],desc:'একসঙ্গে এগিয়ে যাওয়ার প্রত্যয়ে',tone:''},
+{id:'pioneers',name:'পায়োনিয়ার্স',leader:'সাদমান হোসেন',members:[1323,1324,1325],desc:'নতুন সম্ভাবনার পথে',tone:'tone2'},
+{id:'trailblazers',name:'ট্রেইলব্লেজার্স',leader:'তানভীর আহমেদ',members:[1326,1327,1328],desc:'লক্ষ্য ছাড়িয়ে যাওয়ার দল',tone:'tone3'},
+{id:'innovators',name:'ইনোভেটর্স',leader:'মাহির ইসলাম',members:[1329,1330,1331],desc:'ভাবনা থেকে বাস্তবতায়',tone:'tone4'}
+];
+const people=[
+{id:1304,name:'আরিফুর রহমান আকিব',team:'vanguard',sales:5680,profit:3420,cups:238,packets:18,consumed:42,avatar:'আ',rating:5,comment:'দল হিসেবে আমাদের সমন্বয় ভালো ছিল। সবাই নিজের জায়গা থেকে চেষ্টা করেছে। সামনে আরও ভালো করার সুযোগ আছে।'},
+{id:1319,name:'শাহরিয়ার ইসলাম সিয়াম',team:'vanguard',sales:5120,profit:3180,cups:214,packets:16,consumed:38,avatar:'শ',rating:5,comment:'টিমের সবাই সহযোগিতা করেছে। কাস্টমারের সঙ্গে যোগাযোগের অভিজ্ঞতা অনেক ভালো হয়েছে।'},
+{id:1318,name:'মো. সিরাজুল ইসলাম',team:'vanguard',sales:4760,profit:2910,cups:205,packets:14,consumed:35,avatar:'স',rating:4,comment:'দলীয় কাজের পরিবেশ ভালো ছিল। আরও পরিকল্পিতভাবে কাজ করলে ফলাফল বাড়বে।'},
+{id:1308,name:'রবিউল হাসান',team:'vanguard',sales:4380,profit:2670,cups:190,packets:13,consumed:32,avatar:'র',rating:5,comment:'এই প্রোগ্রাম থেকে বাস্তব বিক্রয়ের অনেক অভিজ্ঞতা পেয়েছি। টিমের সহযোগিতা প্রশংসনীয়।'},
+{id:1323,name:'ফারদিন হায়ে রিশাত',team:'pioneers',sales:6100,profit:3650,cups:252,packets:20,consumed:45,avatar:'ফ',rating:5,comment:'আমাদের টিমের সবাই লক্ষ্য পূরণে আন্তরিক ছিল।'},
+{id:1324,name:'সাদমান হোসেন',team:'pioneers',sales:4930,profit:3020,cups:211,packets:15,consumed:37,avatar:'স',rating:4,comment:'একসঙ্গে কাজ করার মাধ্যমে অনেক কিছু শিখেছি।'},
+{id:1325,name:'নাবিল আহমেদ',team:'pioneers',sales:4210,profit:2490,cups:182,packets:12,consumed:30,avatar:'ন',rating:4,comment:'দলের মধ্যে যোগাযোগ আরও বাড়ালে ভালো ফল আসবে।'},
+{id:1326,name:'তানভীর আহমেদ',team:'trailblazers',sales:5520,profit:3310,cups:230,packets:17,consumed:40,avatar:'তা',rating:5,comment:'প্রতিযোগিতাটি আমাদের আত্মবিশ্বাস বাড়িয়েছে।'},
+{id:1327,name:'ইমরান হোসেন',team:'trailblazers',sales:4610,profit:2760,cups:198,packets:13,consumed:34,avatar:'ই',rating:4,comment:'টিমের সদস্যরা দায়িত্বশীল ছিল।'},
+{id:1328,name:'রায়হান কবির',team:'trailblazers',sales:3890,profit:2240,cups:169,packets:11,consumed:27,avatar:'রা',rating:4,comment:'নতুন কাস্টমারদের সঙ্গে কথা বলার অভিজ্ঞতা হয়েছে।'},
+{id:1329,name:'মাহির ইসলাম',team:'innovators',sales:5280,profit:3190,cups:222,packets:16,consumed:39,avatar:'মা',rating:5,comment:'দলের মধ্যে ভালো বোঝাপড়া ছিল।'},
+{id:1330,name:'আদনান রহমান',team:'innovators',sales:4480,profit:2680,cups:193,packets:13,consumed:33,avatar:'আ',rating:4,comment:'প্রতিদিনের অভিজ্ঞতা পরের দিনের কাজে সাহায্য করেছে।'}
+];
+const fmt=n=>'৳'+Math.round(n).toLocaleString('bn-BD'),num=n=>Math.round(n).toLocaleString('bn-BD');
+const teamOf=id=>teams.find(t=>t.id===id),sum=k=>people.reduce((s,p)=>s+p[k],0);
+teams.forEach(t=>{let m=people.filter(p=>p.team===t.id);['sales','profit','cups','packets'].forEach(k=>t[k]=m.reduce((s,p)=>s+p[k],0))});
+const ranked=[...people].sort((a,b)=>b.profit-a.profit);
+function go(page,id){render(page,id);document.querySelectorAll('.nav-tab').forEach(b=>b.classList.toggle('active',b.dataset.page===page||(page==='person'&&b.dataset.page==='participants')||(page==='team'&&b.dataset.page==='teams')));document.getElementById('mainNav').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.nav-tab').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
+function sectionHead(k,title,desc,action=''){return `<div class="section-head"><div><div class="section-kicker">${k}</div><h2>${title}</h2><p>${desc}</p></div>${action}</div>`}
+function stat(label,value,note,cls){return `<div class="stat ${cls}"><div class="stat-label">${label}</div><div class="stat-value">${value}</div><div class="stat-note">${note}</div></div>`}
+function mini(label,value){return `<div class="mini-stat"><span>${label}</span><b>${value}</b></div>`}
+function bars(vals,labs){let max=Math.max(...vals)*1.2,w=720,h=220,L=42,R=8,T=15,B=30,ph=h-T-B,pw=w-L-R,step=pw/vals.length,s='';for(let i=0;i<4;i++){let y=T+i*ph/3;s+=`<line x1="${L}" y1="${y}" x2="${w-R}" y2="${y}" stroke="#eeeaf8" stroke-dasharray="3 4"/><text x="${L-8}" y="${y+3}" text-anchor="end" font-size="8" fill="#aaa3c4">${num(max*(1-i/3)/1000)}k</text>`}vals.forEach((v,i)=>{let bh=v/max*ph,x=L+i*step+step*.22,y=T+ph-bh;s+=`<rect x="${x}" y="${y}" width="${step*.56}" height="${bh}" rx="5" fill="${i%2?'#ff625f':'#684cff'}"/><text x="${x+step*.28}" y="${y-5}" text-anchor="middle" font-size="8" fill="#514a79">${num(v)}</text><text x="${x+step*.28}" y="${h-8}" text-anchor="middle" font-size="8" fill="#8c86a8">${labs[i]}</text>`});return `<svg class="chart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">${s}</svg>`}
+function donut(a,b,c1,c2,center){let p=a/(a+b)*100;return `<div class="donut" style="background:conic-gradient(${c1} 0 ${p}%,${c2} ${p}% 100%)"><div class="donut-center">${center}<small>অবদান</small></div></div>`}
+function personCard(p){let r=ranked.findIndex(x=>x.id===p.id)+1,c=r===1?'rank1':r===2?'rank2':r===3?'rank3':'';return `<article class="person-card ${c}" onclick="go('person',${p.id})"><div class="rank-badge">#${num(r)} ${r===1?'👑':r===2?'🥈':r===3?'🥉':''}</div><div class="person-top"><div class="person-avatar">${p.avatar}</div><div><div class="person-name">${p.name}</div><div class="person-meta">রোল ${p.id} · ${teamOf(p.team).name}</div></div></div><div class="person-stats"><div><span>মোট সেলস</span><b>${fmt(p.sales)}</b></div><div><span>মোট প্রফিট</span><b class="green">${fmt(p.profit)}</b></div><div><span>কাপ বিক্রি</span><b>${num(p.cups)} টি</b></div><div><span>প্যাকেট বিক্রি</span><b>${num(p.packets)} টি</b></div></div></article>`}
+function teamCard(t){let m=people.filter(p=>p.team===t.id);return `<article class="team-card" onclick="go('team','${t.id}')"><div class="team-cover ${t.tone}"><div><small>TEAM PERFORMANCE</small><h3>${t.name}</h3><small>${t.desc}</small></div><div class="team-avatars">${m.slice(0,4).map(p=>`<span>${p.avatar}</span>`).join('')}</div></div><div class="team-body"><div class="team-metrics"><div><span>মোট সেলস</span><b>${fmt(t.sales)}</b></div><div><span>মোট প্রফিট</span><b class="green">${fmt(t.profit)}</b></div><div><span>কাপ বিক্রি</span><b>${num(t.cups)}</b></div></div><div class="team-foot"><span>${m.length} জন সদস্য · লিডার ${t.leader}</span><strong>বিস্তারিত দেখুন ↗</strong></div></div></article>`}
+function hero(){return `<section class="hero"><div class="hero-shell"><div class="hero-copy"><div class="eyebrow">A REAL-WORLD SALES CHALLENGE · 2026</div><h1>বিক্রয়ের লড়াই,<br><em>অর্জনের গল্প।</em></h1><p>Battle of Cups শুধু একটি প্রতিযোগিতা নয়—এটি বাস্তব বিক্রয়, দলীয় প্রচেষ্টা, আত্মবিশ্বাস ও উদ্যোক্তা হওয়ার অভিজ্ঞতার এক যাত্রা। দেখুন অংশগ্রহণকারী ও টিমগুলোর পারফরম্যান্স।</p><div class="hero-actions"><button class="btn-primary" onclick="go('leaderboard')">সেরা পারফর্মার দেখুন ↗</button><button class="btn-outline" onclick="go('teams')">টিমগুলো ঘুরে দেখুন</button></div></div><div class="hero-art"><div class="hero-orbit"><div class="cup-steam"></div><div class="hero-cup"></div><div class="tag-star">✦</div><div class="float-tag tag-one"><small>মোট অংশগ্রহণকারী</small>${num(people.length)} জন</div><div class="float-tag tag-two"><small>সম্মিলিত প্রফিট</small>${fmt(sum('profit'))}</div></div></div></div></section>`}
+function home(){return `${hero()}<section class="section">${sectionHead('THE BIG PICTURE','প্রতিযোগিতার এক নজরে','ব্যাচের সম্মিলিত বিক্রয় ও অর্জনের পরিসংখ্যান')}<div class="stat-grid">${stat('মোট কাপ বিক্রি',num(sum('cups'))+' টি','সকল অংশগ্রহণকারীর সম্মিলিত বিক্রি','purple')}${stat('মোট সেলস',fmt(sum('sales')),'সর্বমোট বিক্রয় আয়','coral')}${stat('মোট প্রফিট',fmt(sum('profit')),'সর্বমোট অর্জিত প্রফিট','mint')}</div><div class="mini-grid">${mini('মোট অংশগ্রহণকারী',num(people.length)+' জন')}${mini('মোট টিম',num(teams.length)+' টি')}${mini('মোট প্যাকেট বিক্রি',num(sum('packets'))+' টি')}${mini('মোট প্যাকেট কনজিউমড',num(sum('packets')+sum('consumed'))+' টি')}</div></section><section class="section"><div class="highlight-grid"><div class="highlight"><div class="highlight-icon">♛</div><div><small>সর্বোচ্চ প্রফিট</small><b>${ranked[0].name}</b><strong>${fmt(ranked[0].profit)}</strong></div></div><div class="highlight"><div class="highlight-icon">↗</div><div><small>সর্বোচ্চ সেলস</small><b>${[...people].sort((a,b)=>b.sales-a.sales)[0].name}</b><strong>${fmt(Math.max(...people.map(p=>p.sales)))}</strong></div></div><div class="highlight"><div class="highlight-icon">★</div><div><small>সেরা টিম</small><b>${[...teams].sort((a,b)=>b.profit-a.profit)[0].name}</b><strong>${fmt(Math.max(...teams.map(t=>t.profit)))}</strong></div></div></div></section><section class="section"><div class="panel"><div class="panel-head"><div><h3>দিনভিত্তিক সেলস</h3><p>প্রতিদিনের সম্মিলিত বিক্রয়ের চিত্র</p></div><div class="legend"><span><i style="background:#684cff"></i>কাপ</span><span><i style="background:#ff625f"></i>প্যাকেট</span></div></div>${bars([1250,1850,2300,900,0,3400,2800,3900,0,2600,1800,0,5100,2200],['১ম','২য়','৩য়','৪র্থ','৫ম','৬ষ্ঠ','৭ম','৮ম','৯ম','১০ম','১১তম','১২তম','১৩তম','১৪তম'])}</div><div class="analytics-grid"><div class="panel"><div class="panel-head"><div><h3>সেলসের উৎস</h3><p>কাপ ও প্যাকেট বিক্রয়ের অবদান</p></div></div><div class="donut-row">${donut(sum('cups'),sum('packets')*12,'#ff625f','#684cff','৯২%')}<div class="donut-legend"><div><i class="dot" style="background:#ff625f"></i>কাপ বিক্রি <b>${num(sum('cups'))}</b></div><div><i class="dot" style="background:#684cff"></i>প্যাকেট বিক্রি <b>${num(sum('packets'))}</b></div></div></div></div><div class="panel"><div class="panel-head"><div><h3>টিমভিত্তিক প্রফিট</h3><p>টিমগুলোর সম্মিলিত অবদান</p></div></div><div class="donut-row">${donut(teams[0].profit,teams.slice(1).reduce((s,t)=>s+t.profit,0),'#20cba5','#ffb51b','৩১%')}<div class="donut-legend">${teams.map((t,i)=>`<div><i class="dot" style="background:${['#20cba5','#ffb51b','#684cff','#ff625f'][i]}"></i>${t.name} <b>${fmt(t.profit)}</b></div>`).join('')}</div></div></div></div></section><section class="section">${sectionHead('MEET THE TEAMS','প্রতিযোগিতার টিমগুলো','প্রতিটি টিমের সম্মিলিত অর্জন ও পরিচিতি',`<button class="text-link" onclick="go('teams')">সব টিম দেখুন ↗</button>`)}<div class="team-grid">${teams.slice(0,2).map(teamCard).join('')}</div></section><section class="section">${sectionHead('TOP PERFORMERS','সেরা পারফর্মার','প্রফিটের ভিত্তিতে শীর্ষ তিনজন অংশগ্রহণকারী',`<button class="text-link" onclick="go('leaderboard')">সম্পূর্ণ লিডারবোর্ড ↗</button>`)}<div class="person-grid">${ranked.slice(0,3).map(personCard).join('')}</div></section><section class="about-band"><div><h3>প্রতিটি বিক্রয়ের পেছনে আছে একটি গল্প।</h3><p>এই প্রতিযোগিতায় অংশগ্রহণকারীরা বাস্তব কাস্টমারের সঙ্গে যোগাযোগ, পণ্য উপস্থাপন, বিক্রয় এবং দলীয়ভাবে কাজ করার অভিজ্ঞতা অর্জন করছে।</p></div><button class="btn-primary" onclick="go('participants')">সব অংশগ্রহণকারী দেখুন ↗</button></section>`}
+function directory(kind){let teamMode=kind==='teams';return `${sectionHead(teamMode?'TEAM DIRECTORY':'PARTICIPANT DIRECTORY',teamMode?'সকল টিম':'সকল অংশগ্রহণকারী',teamMode?'টিমগুলোর পারফরম্যান্স ও সদস্যদের পরিচিতি':'ব্যক্তিগত পারফরম্যান্স, র‍্যাঙ্কিং ও টিম পরিচিতি')}<div class="filter-bar"><span class="filter-label">ফিল্টার</span><button class="filter-chip ${teamMode?'':'active'}" onclick="go('participants')">ব্যক্তিগত</button><button class="filter-chip ${teamMode?'active':''}" onclick="go('teams')">টিমভিত্তিক</button>${teamMode?'':`<input class="search" id="searchBox" placeholder="নাম অথবা রোল দিয়ে খুঁজুন..." oninput="applyFilters()"><select class="select" id="teamSelect" onchange="applyFilters()"><option value="all">সকল টিম</option>${teams.map(t=>`<option value="${t.id}">${t.name}</option>`).join('')} </select><select class="select" id="sortSelect" onchange="applyFilters()"><option value="profit">প্রফিট অনুযায়ী</option><option value="sales">সেলস অনুযায়ী</option><option value="cups">কাপ অনুযায়ী</option></select>`}</div><div id="directoryResults" style="margin-top:15px">${teamMode?`<div class="team-grid">${teams.map(teamCard).join('')}</div>`:`<div class="person-grid">${ranked.map(personCard).join('')}</div>`}</div>`}
+function applyFilters(){let q=(document.getElementById('searchBox')?.value||'').toLowerCase(),team=document.getElementById('teamSelect')?.value||'all',sort=document.getElementById('sortSelect')?.value||'profit';let list=people.filter(p=>(team==='all'||p.team===team)&&(`${p.name} ${p.id} ${teamOf(p.team).name}`).toLowerCase().includes(q)).sort((a,b)=>b[sort]-a[sort]);document.getElementById('directoryResults').innerHTML=list.length?`<div class="person-grid">${list.map(personCard).join('')}</div>`:'<div class="empty">কোনো অংশগ্রহণকারী পাওয়া যায়নি।</div>'}
+function leaderboard(){return `${sectionHead('HALL OF ACHIEVEMENT','লিডারবোর্ড','মোট প্রফিটের ভিত্তিতে অংশগ্রহণকারীদের অবস্থান')}<div class="leaderboard-list"><div class="leader-row head"><div>অবস্থান</div><div>অংশগ্রহণকারী</div><div>টিম</div><div>কাপ</div><div>মোট প্রফিট</div></div>${ranked.map((p,i)=>`<div class="leader-row" onclick="go('person',${p.id})"><div class="rank-number ${i===0?'gold':i===1?'silver':i===2?'bronze':''}">${i===0?'👑':i===1?'🥈':i===2?'🥉':num(i+1)}</div><div class="leader-person"><div class="person-avatar">${p.avatar}</div><div>${p.name}<small style="display:block;color:#999;font-weight:400">রোল ${p.id}</small></div></div><div>${teamOf(p.team).name}</div><div>${num(p.cups)}</div><div class="green" style="font:700 12px Manrope">${fmt(p.profit)}</div></div>`).join('')}</div>`}
+function detailStats(obj,isTeam){let packets=obj.packets,consumed=isTeam?people.filter(p=>p.team===obj.id).reduce((s,p)=>s+p.consumed,0):obj.consumed;return `<div class="detail-stats"><div class="detail-stat"><span>মোট কাপ</span><b>${num(obj.cups)} টি</b></div><div class="detail-stat"><span>মোট সেলস</span><b>${fmt(obj.sales)}</b></div><div class="detail-stat"><span>মোট প্রফিট</span><b class="green">${fmt(obj.profit)}</b></div><div class="detail-stat"><span>প্যাকেট বিক্রি</span><b>${num(packets)} টি</b></div><div class="detail-stat"><span>প্যাকেট কনজিউমড</span><b>${num(packets+consumed)} টি</b></div><div class="detail-stat"><span>সেরা পারফরম্যান্সের দিন</span><b>৮ম দিন</b></div></div>`}
+function dailyRows(p){return Array.from({length:7},(_,i)=>{let f=[.8,1.1,.7,1.3,.9,1.2,1][i];return `<tr><td>${i+1}তম দিন</td><td>${num(p.cups*[.12,.15,.1,.18,.14,.16,.15][i])}</td><td>${num(p.packets*[.1,.15,.1,.2,.15,.15,.15][i])}</td><td>${fmt(p.sales/7*f)}</td><td class="green">${fmt(p.profit/7*f)}</td></tr>`}).join('')}
+function personPage(id){let p=people.find(x=>x.id==id)||people[0],t=teamOf(p.team),r=ranked.findIndex(x=>x.id===p.id)+1;return `${sectionHead('PARTICIPANT PROFILE','অংশগ্রহণকারীর প্রোফাইল','ব্যক্তিগত অর্জন ও বিক্রয় পরিসংখ্যান',`<button class="text-link" onclick="go('participants')">← সকল অংশগ্রহণকারী</button>`)}<div class="detail-hero"><div class="detail-avatar">${p.avatar}</div><div><h2>${p.name}</h2><p>রোল ${p.id} · ${t.name} · ${t.leader===p.name?'টিম লিডার':'টিম সদস্য'}</p></div><div class="detail-badge">🏆 ${num(r)}তম অবস্থান</div></div>${detailStats(p,false)}<div class="section"><div class="panel"><div class="panel-head"><div><h3>দিনভিত্তিক সেলস</h3><p>দৈনিক বিক্রয় পারফরম্যান্স</p></div><div class="legend"><span><i style="background:#684cff"></i>সেলস</span></div></div>${bars([p.sales*.1,p.sales*.14,p.sales*.09,p.sales*.18,p.sales*.13,p.sales*.2,p.sales*.16],['১ম','২য়','৩য়','৪র্থ','৫ম','৬ষ্ঠ','৭ম'])}</div></div><div class="detail-columns"><div class="panel"><div class="panel-head"><div><h3>দৈনিক পারফরম্যান্স</h3><p>সংক্ষিপ্ত বিক্রয় প্রতিবেদন</p></div></div><div class="table-wrap"><table><thead><tr><th>দিন</th><th>কাপ</th><th>প্যাকেট</th><th>সেলস</th><th>প্রফিট</th></tr></thead><tbody>${dailyRows(p)}</tbody></table></div></div><div class="panel"><div class="panel-head"><div><h3>টিমের সদস্য</h3><p>${t.name}</p></div></div>${people.filter(x=>x.team===p.team).map(x=>`<div class="member-row" onclick="go('person',${x.id})"><div class="person-avatar">${x.avatar}</div><div>${x.name}<small>রোল ${x.id}</small></div><b>${fmt(x.profit)}</b></div>`).join('')}</div></div><div class="feedback"><div class="section-kicker" style="color:#a87813">TEAM FEEDBACK</div><b>টিম পারফরম্যান্স সম্পর্কে মতামত</b><div class="stars">${'★'.repeat(p.rating)}${'☆'.repeat(5-p.rating)}</div><p>“${p.comment}”</p><small style="color:#9a8b6b">ডেমো ফিডব্যাক · ${p.name}</small></div>`}
+function teamPage(id){let t=teamOf(id)||teams[0],m=people.filter(p=>p.team===t.id);return `${sectionHead('TEAM PROFILE','টিম প্রোফাইল','দলীয় অর্জন, সদস্যদের অবদান ও অগ্রগতি',`<button class="text-link" onclick="go('teams')">← সকল টিম</button>`)}<div class="detail-hero"><div class="detail-avatar">◈</div><div><h2>${t.name}</h2><p>টিম লিডার: ${t.leader} · ${m.length} জন সদস্য</p></div><div class="detail-badge">TEAM PROFILE</div></div>${detailStats(t,true)}<div class="section"><div class="panel"><div class="panel-head"><div><h3>টিমের দিনভিত্তিক সেলস</h3><p>দৈনিক সম্মিলিত বিক্রয়ের চিত্র</p></div></div>${bars([t.sales*.08,t.sales*.12,t.sales*.1,t.sales*.17,t.sales*.13,t.sales*.2,t.sales*.2],['১ম','২য়','৩য়','৪র্থ','৫ম','৬ষ্ঠ','৭ম'])}</div></div><div class="detail-columns"><div class="panel"><div class="panel-head"><div><h3>সদস্যভিত্তিক অবদান</h3><p>প্রফিট অনুযায়ী সাজানো</p></div></div>${[...m].sort((a,b)=>b.profit-a.profit).map(p=>`<div class="member-row" onclick="go('person',${p.id})"><div class="person-avatar">${p.avatar}</div><div>${p.name}<small>রোল ${p.id}</small></div><b class="green">${fmt(p.profit)}</b></div>`).join('')}</div><div class="panel"><div class="panel-head"><div><h3>সেলসের উৎস</h3><p>কাপ ও প্যাকেট বিক্রির অনুপাত</p></div></div><div class="donut-row">${donut(t.cups,t.packets*12,'#ff625f','#684cff','৯২%')}<div class="donut-legend"><div><i class="dot" style="background:#ff625f"></i>কাপ <b>${num(t.cups)}</b></div><div><i class="dot" style="background:#684cff"></i>প্যাকেট <b>${num(t.packets)}</b></div></div></div></div></div><div class="section panel"><div class="panel-head"><div><h3>সদস্যদের পারফরম্যান্স</h3><p>টিমের প্রতিটি সদস্যের সংক্ষিপ্ত ফলাফল</p></div></div><div class="table-wrap"><table><thead><tr><th>সদস্য</th><th>রোল</th><th>কাপ</th><th>প্যাকেট</th><th>মোট সেলস</th><th>মোট প্রফিট</th></tr></thead><tbody>${m.map(p=>`<tr onclick="go('person',${p.id})" style="cursor:pointer"><td>${p.name}</td><td>${p.id}</td><td>${num(p.cups)}</td><td>${num(p.packets)}</td><td>${fmt(p.sales)}</td><td class="green">${fmt(p.profit)}</td></tr>`).join('')}</tbody></table></div></div>`}
+function render(page,id){let c=document.getElementById('content');if(page==='home')c.innerHTML=home();else if(page==='teams')c.innerHTML=directory('teams');else if(page==='participants')c.innerHTML=directory('participants');else if(page==='leaderboard')c.innerHTML=leaderboard();else if(page==='person')c.innerHTML=personPage(id);else if(page==='team')c.innerHTML=teamPage(id);document.querySelectorAll('.nav-tab').forEach(b=>b.classList.toggle('active',b.dataset.page===page||(page==='person'&&b.dataset.page==='participants')||(page==='team'&&b.dataset.page==='teams')))}
+render('home');
+</script>
+</body>
+</html>
